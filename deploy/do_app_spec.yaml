@@ -20,6 +20,9 @@
 #   POST /verify      REST endpoint for the SDK interceptors (key in JSON body)
 
 name: eif-engine
+alerts:
+  - rule: DEPLOYMENT_FAILED
+  - rule: DOMAIN_FAILED
 region: nyc1
 
 services:
