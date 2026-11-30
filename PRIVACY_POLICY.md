@@ -39,7 +39,7 @@ with the decision, rule IDs and timestamps, and stores the caller and session ID
 as keyed pseudonyms, for 184 days, in the United States. Each check returns a Log ID
 (`event_id`); EIF hands both Log IDs back to you with the answer and lists them on
 your EIF session, so you can later confirm with ComplyEdge that the text you kept is
-the text that was checked. EIF still keeps no copy of the text. These records feed EIF's public [enforcement seal](https://trust.complyedge.io/eif),
+the text that was checked. EIF still keeps no copy of the text. These records feed EIF's public [enforcement seal](https://trust.complyedge.io/leocelis),
 which shows only aggregate counts. If ComplyEdge is unreachable, the call runs without
 the check. ComplyEdge is built by the same author as EIF. Legal basis (GDPR Art. 6):
 legitimate interests (Art. 6(1)(f)), keeping the hosted service's inputs and outputs

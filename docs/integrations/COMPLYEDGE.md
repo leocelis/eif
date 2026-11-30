@@ -2,7 +2,7 @@
 
 EIF uses [ComplyEdge](https://complyedge.io) TrustLint on LLM-facing artifacts: offline EU AI Act screening, optional runtime checks, and a public trust surface.
 
-**Tenant slug:** `eif`
+**Tenant slug:** `leocelis` (shared by Leo Celis's open-source projects; this server reports under agent_id `eif-mcp`)
 
 ---
 
@@ -97,9 +97,9 @@ Tests: `tests/unit/test_runtime_compliance.py`. Intent:
 
 | Surface | URL |
 |---------|-----|
-| Enforcement seal (SVG) | https://api.complyedge.io/v1/public/badge/eif.svg |
+| Enforcement seal (SVG) | https://api.complyedge.io/v1/public/badge/leocelis.svg |
 | Trust JSON | https://api.complyedge.io/v1/public/trust/eif |
-| Trust page | https://trust.complyedge.io/eif |
+| Trust page | https://trust.complyedge.io/leocelis |
 | Origin site | https://github.com/leocelis/eif |
 
 The seal reflects **live runtime audit data** (checks in 24h / 30d). It is not a static marketing badge.
@@ -118,14 +118,14 @@ Scope is set in `.trustlint.yaml` and mirrored in `scripts/compliance/check.sh`'
 
 ## Operator setup (BYOK)
 
-1. Provision a ComplyEdge tenant with slug `eif` and store the API key in env only: `COMPLYEDGE_API_KEY` (GitHub Actions secret for the optional runtime job, never in git).
+1. Provision a ComplyEdge tenant (here: the shared `leocelis` tenant) and store the API key in env only: `COMPLYEDGE_API_KEY` (GitHub Actions secret for the optional runtime job, never in git).
 2. Enable public trust:
 
 ```bash
 curl -s -X PATCH https://api.complyedge.io/v1/tenant/trust \
   -H "Authorization: Bearer $COMPLYEDGE_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"trust_public_enabled": true, "public_slug": "eif", "display_name": "EIF - Epistemic Integrity Framework", "website_url": "https://github.com/leocelis/eif"}'
+  -d '{"trust_public_enabled": true, "public_slug": "leocelis", "display_name": "Leocelis.com", "website_url": "https://leocelis.com"}'
 ```
 
 3. Seed runtime checks (feeds the live seal):

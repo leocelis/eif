@@ -8,7 +8,7 @@
   <a href="https://python.org"><img src="https://img.shields.io/badge/python-3.11+-blue.svg" alt="Python 3.11+"></a>
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-compatible-purple.svg" alt="MCP Compatible"></a>
   <a href="https://github.com/leocelis/eif/actions/workflows/ci.yml"><img src="https://github.com/leocelis/eif/actions/workflows/ci.yml/badge.svg" alt="tests"></a>
-  <a href="https://trust.complyedge.io/eif"><img src="https://api.complyedge.io/v1/public/badge/eif.svg" alt="ComplyEdge runtime enforcement"></a>
+  <a href="https://trust.complyedge.io/leocelis"><img src="https://api.complyedge.io/v1/public/badge/leocelis.svg" alt="ComplyEdge runtime enforcement"></a>
 </p>
 
 ---
