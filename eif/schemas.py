@@ -17,7 +17,7 @@ from pydantic import BaseModel, Field, field_validator
 # Constants
 # ─────────────────────────────────────────────
 
-ENGINE_VERSION = "4.3.0"
+ENGINE_VERSION = "4.3.1"
 
 # Decision thresholds
 THRESHOLD_ACT: float = 0.70

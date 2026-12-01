@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.3.1] - 2026-12-01
+
+### Changed
+- README: the ComplyEdge seal now links the shared Leocelis.com trust page.
+
 ## [4.3.0] - 2026-11-20
 
 ### Changed
